@@ -19,7 +19,6 @@ services:
     ports:
       - "8000:8000"
     volumes:
-      - .:/app
       - media_data:/vol/web/media
       - static_data:/vol/web/static
     environment:
