@@ -1,0 +1,17 @@
+.git/
+.github/
+.gitignore
+__pycache__/
+*.py[cod]
+*$py.class
+*.sqlite3
+*.log
+.env
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+staticfiles/
+media/
