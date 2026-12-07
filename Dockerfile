@@ -15,8 +15,8 @@ RUN adduser \
     --no-create-home \
     my_user
 
-RUN mkdir -p /files/media
-RUN chown -R my_user /files/media
-RUN chmod -R 755 /files/media
+RUN mkdir -p /files/media /files/static
+RUN chown -R my_user /files/media /files/static
+RUN chmod -R 755 /files/media /files/static
 
 USER my_user
