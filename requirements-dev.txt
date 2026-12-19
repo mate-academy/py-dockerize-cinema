@@ -1,3 +1,6 @@
+django
+djangorestframework
+djangorestframework-simplejwt
+drf-spectacular
 markdown
 django-filter
-psycopg2-binary
