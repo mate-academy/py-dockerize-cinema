@@ -9,3 +9,5 @@ djangorestframework-simplejwt
 drf-spectacular
 Pillow
 psycopg2-binary
+markdown
+django-filter
