@@ -1,0 +1,14 @@
+.git/
+.github/
+.idea/
+.vscode/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.DS_Store
+db.sqlite3
+media/
+static/
+README.md
