@@ -21,7 +21,7 @@ services:
     env_file:
       - .env
     volumes:
-      - pgdata:$PGDATA
+      - pgdata:/var/lib/postgresql/data
 
 volumes:
   pgdata:
