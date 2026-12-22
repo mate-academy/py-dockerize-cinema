@@ -1,0 +1,10 @@
+.venv
+venv
+**/__pycache__
+**/*.pyc
+.git
+.github/workflows/
+.idea
+.env
+db.sqlite3
+media
