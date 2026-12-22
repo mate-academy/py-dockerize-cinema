@@ -5,7 +5,7 @@ from django.db import connection, OperationalError
 
 
 class Command(BaseCommand):
-    help = "Wait until the database is available"
+    help = "Wait until the database is available"  # noqa: VNE003
 
     def handle(self, *args, **options):
         self.stdout.write("Waiting for database...")
