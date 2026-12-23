@@ -1,0 +1,16 @@
+.git
+.github
+.idea
+.vscode
+*.iml
+.DS_Store
+venv
+.venv
+**/__pycache__
+*.pyc
+.pytest_cache
+.env
+.env.*
+**db.sqlite3
+media
+README.md
