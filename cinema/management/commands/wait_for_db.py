@@ -11,12 +11,12 @@ class Command(BaseCommand):
     def handle(self, *args, **options):
         self.stdout.write("Waiting for database...")
 
-        db_conn = None
+        database_ready = False
 
-        while not db_conn:
+        while not database_ready:
             try:
-                db_conn = connections["default"]
-                db_conn.ensure_connection()
+                connections["default"].ensure_connection()
+                database_ready = True
             except OperationalError:
                 self.stdout.write("Database unavailable, waiting 1 second...")
                 time.sleep(1)
