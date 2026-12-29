@@ -10,7 +10,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 COPY . .
 
-RUN adduser --disabled-password --no-create-home django-user \
+RUN adduser -D -H django-user \
     && mkdir -p /vol/web/media /vol/web/static \
     && chown -R django-user /vol/web
 
